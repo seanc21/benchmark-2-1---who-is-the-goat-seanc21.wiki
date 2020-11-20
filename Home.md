@@ -1,0 +1,1 @@
+![Messi the Goat](https://images.ladbible.com/resize?type=jpeg&url=http://beta.ems.ladbiblegroup.com/s3/content/b0db02c15d38812c6af0fbf68f24e1d5.jpg&quality=70&width=648&aspectratio=16:9&extend=white)Welcome to the benchmark-2-1---who-is-the-goat-seanc21 wiki!
